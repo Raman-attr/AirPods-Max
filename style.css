@@ -1,0 +1,142 @@
+@font-face {
+    font-family: vontage;
+    src: url(./VintageGroove-Regular.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: white;
+}
+#nav{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap: 35px;
+    margin-top: 10px;
+}
+#nav a{
+    text-decoration: none;
+    color: black;
+    font-weight: 300;
+}
+#center{
+    height: 90%;
+    width: 100%;
+    background-color: rgba(190, 186, 186, 0.875);
+    font-family: vontage;
+}
+#center>h1{
+    color: white;
+    font-size: 180px;
+    font-weight: 900;
+}
+#center img{
+    position: absolute;
+    top: 9%;
+    left: 5%;
+    /* background: transparent;
+    mix-blend-mode: multiply; */
+}
+.center2{
+    position: absolute;
+    top: 25%;
+    left: 38%;
+    width: 300px;
+
+}
+.center2>h1{
+    color: #000;
+    font-size: 50px;
+    font-weight: bold;
+}
+.center2>p{
+    margin-top: 10px;
+}
+.center2>button{
+    margin-top: 10px;
+    height: 50px;
+    width: 100px;
+    padding: 10px 10px;
+    border-radius: 50%;
+}
+.center3{
+    position: absolute;
+    top: 9%;
+    right: 35%;
+}
+#section{
+    background-color: #fff;
+    height: 100%;
+    width: 100%;
+}
+.image{
+    position: absolute;
+    left: 5%;
+}
+.paragraph{
+    position: absolute;
+    top:120%;
+    left: 27%;
+    width: 305px;
+}
+.paragraph>p{
+    font-size: 50px;
+    color: rgba(193, 187, 187, 0.704);
+    font-family: vontage;
+    font-weight: bolder;
+}
+.section2{
+    position: absolute;
+    left: 35%;
+    top: 145%;
+}
+.section2>p{
+    width: 500px;
+    line-height: 1.8;
+    font-family: vontage;
+}
+#container{
+    height: 100%;
+    width: 100%;
+    background-color:rgba(190, 186, 186, 0.875); 
+}
+.heading{
+    position: absolute;
+    left: 5%;
+    top: 205vh;
+}
+.heading>h1{
+    font-size: 35px;
+    font-family: vontage;
+    font-weight: bolder;
+    color: #4a3f3f;
+}
+.image2{
+    position: absolute;
+    right: 5%;
+    top: 176vh;
+}
+.heading2{
+    position: absolute;
+    left: 10%;
+    top: 225vh;
+}
+.heading2>p{
+    width: 500px;
+    font-size: 25px;
+    font-family: vontage;
+    line-height: 1.8;
+}
+.arrow>i{
+    height: 300px;
+    color: black;
+}
